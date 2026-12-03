@@ -2,6 +2,7 @@
 
 An experimental non-neural emergent AI system for machine vision, loosely inspired by Marvin Minsky’s *Society of Mind* and classic blackboard architectures.
 
+
 ## Current Status
 
 **v0.1** — Minimal working skeleton.
